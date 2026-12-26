@@ -238,7 +238,7 @@ nav.main a[aria-current="page"]{color:var(--white);background:rgba(244,239,230,.
   font-size:clamp(1.2rem,2.4vw,1.5rem);
   color:var(--cream);
   margin:22px auto 0;
-  max-width:28ch;
+  max-width:36rem;
   font-weight:600;
 }
 .author-hero .hero-actions{justify-content:center}
@@ -428,7 +428,10 @@ h2.section-title{font-size:clamp(2.6rem,5.5vw,4.1rem);margin:10px 0 14px;color:v
   gap:10px;
   margin:8px 0 18px;
 }
-.world-card .cover-row.single{grid-template-columns:minmax(0,220px)}
+.world-card .cover-row.single{
+  grid-template-columns:minmax(0,280px);
+  justify-content:center;
+}
 .world-card .cover-frame{width:100%;padding:8px;margin:0}
 .world-card .card-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
 
