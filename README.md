@@ -19,4 +19,4 @@ Then open `http://localhost:8080/`.
 3. Set the publish directory to `.` (already set in `netlify.toml`).
 4. After the first deploy, enable form notifications for `reader-club` and `contact` in the Netlify dashboard.
 
-Netlify Free supports static deploys from a private GitHub repository.
+Netlify Free supports static deploys from a private GitHub repository when the HEAD commit on `main` is authored by the verified repository owner.
